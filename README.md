@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/databutton-databutton-mcp-badge.png)](https://mseep.ai/app/databutton-databutton-mcp)
+
 # Databutton MCP – build your own MCPs
 
 We released a game changing way for anyone to build their own MCP servers in Databutton.
